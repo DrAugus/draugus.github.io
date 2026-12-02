@@ -172,14 +172,14 @@ importers:
         specifier: ^4.0.0
         version: 4.0.0
       '@types/leaflet':
-        specifier: 1.9.22
-        version: 1.9.22
+        specifier: 1.9.23
+        version: 1.9.23
       '@vite-pwa/vitepress':
         specifier: ^2.0.0
         version: 2.0.6(rolldown@1.2.18)(vite@8.3.8(sass@1.108.2)(terser@5.51.2))(vitepress@1.6.4(@algolia/client-search@5.61.0)(async-validator@4.2.5)(lightningcss@1.33.0)(markdown-it-mathjax3@5.2.0)(postcss@8.5.32)(sass@1.108.2)(search-insights@2.17.3)(terser@5.51.2))
       '@vue-leaflet/vue-leaflet':
         specifier: 0.10.1
-        version: 0.10.1(@types/leaflet@1.9.22)(leaflet@1.9.4)
+        version: 0.10.1(@types/leaflet@1.9.23)(leaflet@1.9.4)
       dayjs:
         specifier: 1.11.23
         version: 1.11.23
@@ -1738,8 +1738,8 @@ packages:
   '@types/hast@3.0.5':
     resolution: {integrity: sha512-rp/ezSWaD1m44dPKICGhiskI13nVr7qTloFwDa/IYkhhf5nzwP+zIQcIJh3WIFSBOy/H1PzB40jPjMDksN4F+g==}
 
-  '@types/leaflet@1.9.22':
-    resolution: {integrity: sha512-h3lhECYEKDasG7LFHu+GiHqAvsgLuQvlJvVZzJDGONo3sEL+wUOqSFLnwkZlK0qVxnxbuGFW8iBlJNYs5wgndA==}
+  '@types/leaflet@1.9.23':
+    resolution: {integrity: sha512-rpvCoR7fQ2I4tFGIDjuyRAXl25e9YiJ9eE7AdJY5aJF8tkgg4ph3fRb9zafM6ZB1YO5LYziZQwh/vW3IOat/+Q==}
 
   '@types/linkify-it@5.0.0':
     resolution: {integrity: sha512-sVDA58zAw4eWAffKOaQH5/5j3XeayukzDk+ewSsnv3p4yJEZHCCzMDiZM8e0OUrRvmpGZ85jf4yDHkHsgBNr9Q==}
@@ -4840,7 +4840,7 @@ snapshots:
     dependencies:
       '@types/unist': 3.0.3
 
-  '@types/leaflet@1.9.22':
+  '@types/leaflet@1.9.23':
     dependencies:
       '@types/geojson': 7946.0.16
 
@@ -4954,12 +4954,12 @@ snapshots:
       vite: 5.4.21(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2)
       vue: 3.5.45
 
-  '@vue-leaflet/vue-leaflet@0.10.1(@types/leaflet@1.9.22)(leaflet@1.9.4)':
+  '@vue-leaflet/vue-leaflet@0.10.1(@types/leaflet@1.9.23)(leaflet@1.9.4)':
     dependencies:
       leaflet: 1.9.4
       vue: 3.5.45
     optionalDependencies:
-      '@types/leaflet': 1.9.22
+      '@types/leaflet': 1.9.23
     transitivePeerDependencies:
       - typescript
 
