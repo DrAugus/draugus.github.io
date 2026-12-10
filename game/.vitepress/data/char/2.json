@@ -1153,5 +1153,203 @@
         "city": "Invalid",
         "ele": "pyro",
         "weapon": "catalyst"
+    },
+    "danica": {
+        "id": "danica",
+        "name": "安娜丝塔夏",
+        "prefix": "",
+        "star": 4,
+        "event_exclusive": false,
+        "intro": "全至冬的女皇，苍星永恒的统御者，妖灵诸氏族与北境子民诸世系的庇护主，诸冬的圣者，恩慈与赦罪的君王，至冬堡、格鲁波夫、基捷、贝洛沃迪诸王公的大君主，极光下诸冻土的支配者与征服者，无限慈爱的奉献者，安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅。",
+        "city": "Invalid",
+        "ele": "pyro",
+        "weapon": "catalyst"
+    },
+    "valeriy": {
+        "id": "valeriy",
+        "name": "达妮卡",
+        "prefix": "",
+        "star": 4,
+        "event_exclusive": false,
+        "intro": "至冬宫的宫廷女仆长，行事严谨、战力强悍。她的沉默与肃仪之下，隐藏着为女皇扫平一切障碍的绝对信念。",
+        "city": "Invalid",
+        "ele": "pyro",
+        "weapon": "catalyst"
+    },
+    "mitya": {
+        "id": "mitya",
+        "name": "瓦列里",
+        "prefix": "",
+        "star": 4,
+        "event_exclusive": false,
+        "intro": "第一近卫掷弹兵团「特殊任务营」的指挥官，履历优异。在保护要员与准时推进计划两大领域，他始终扮演着坚实的盾牌。",
+        "city": "Invalid",
+        "ele": "pyro",
+        "weapon": "catalyst"
+    },
+    "vodyanitsa": {
+        "id": "vodyanitsa",
+        "name": "米提亚",
+        "prefix": "",
+        "star": 4,
+        "event_exclusive": false,
+        "intro": "「皇家能源协会」的能源研究专家，肩负重要且机密的研究任务。天才往往不是省油的灯，他也不例外。",
+        "city": "Invalid",
+        "ele": "pyro",
+        "weapon": "catalyst"
+    },
+    "vesna": {
+        "id": "vesna",
+        "name": "沃雅妮莎",
+        "prefix": "",
+        "star": 4,
+        "event_exclusive": false,
+        "intro": "科洛列夫茨基剧团的首席女高音，离群的水妖。",
+        "city": "Invalid",
+        "ele": "pyro",
+        "weapon": "catalyst"
+    },
+    "alyosha": {
+        "id": "alyosha",
+        "name": "薇斯纳",
+        "prefix": "",
+        "star": 4,
+        "event_exclusive": false,
+        "intro": "冬契军总司令，高贵优雅的风仙。明艳热烈，活力洋溢，钟爱一切美丽而有趣的事物。",
+        "city": "Invalid",
+        "ele": "pyro",
+        "weapon": "catalyst"
+    },
+    "odette": {
+        "id": "odette",
+        "name": "阿罗夏",
+        "prefix": "",
+        "star": 4,
+        "event_exclusive": false,
+        "intro": "纵横于至冬雪原的「职业猎手」。其冷静的外表下，似乎隐藏着别样炙热的「理想」。",
+        "city": "Invalid",
+        "ele": "pyro",
+        "weapon": "catalyst"
+    },
+    "sandrone": {
+        "id": "sandrone",
+        "name": "奥黛塔",
+        "prefix": "",
+        "star": 4,
+        "event_exclusive": false,
+        "intro": "科洛列夫茨基剧团的首席芭蕾舞者，如寒冰般剔透坚硬。",
+        "city": "Invalid",
+        "ele": "pyro",
+        "weapon": "catalyst"
+    },
+    "lohen": {
+        "id": "lohen",
+        "name": "桑多涅",
+        "prefix": "",
+        "star": 4,
+        "event_exclusive": false,
+        "intro": "愚人众执行官第七席，「木偶」。以数理解析事象之人，茶会上永不缺席的优雅淑女。",
+        "city": "Mondstadt",
+        "ele": "pyro",
+        "weapon": "catalyst"
+    },
+    "prune": {
+        "id": "prune",
+        "name": "洛恩",
+        "prefix": "",
+        "star": 4,
+        "event_exclusive": false,
+        "intro": "西风骑士团第五小队副队长，以身代箭，以枪为镞，活跃于最前线的年轻骑士。",
+        "city": "Mondstadt",
+        "ele": "pyro",
+        "weapon": "catalyst"
+    },
+    "nicole": {
+        "id": "nicole",
+        "name": "布伦妮",
+        "prefix": "",
+        "star": 4,
+        "event_exclusive": false,
+        "intro": "小小的「魔女猎人」，四处追寻着「邪恶魔女」的踪迹，这其中似乎有着不为人知的恩怨纠葛。",
+        "city": "Mondstadt",
+        "ele": "pyro",
+        "weapon": "catalyst"
+    },
+    "linnea": {
+        "id": "linnea",
+        "name": "尼可",
+        "prefix": "",
+        "star": 4,
+        "event_exclusive": false,
+        "intro": "魔女N，尼可·莱恩。总而言之——就是「世界线的观测者」。",
+        "city": "Invalid",
+        "ele": "pyro",
+        "weapon": "catalyst"
+    },
+    "varka": {
+        "id": "varka",
+        "name": "莉奈娅",
+        "prefix": "",
+        "star": 4,
+        "event_exclusive": false,
+        "intro": "冒险家协会的顾问，作为妖精的孩子在人类中长大的换生灵。",
+        "city": "Mondstadt",
+        "ele": "pyro",
+        "weapon": "catalyst"
+    },
+    "illuga": {
+        "id": "illuga",
+        "name": "法尔伽",
+        "prefix": "",
+        "star": 4,
+        "event_exclusive": false,
+        "intro": "西风骑士团的大团长，守护蒙德的北风骑士。这名号比北风的怒号更加响亮，这传奇比剑锋的铮鸣更加悠远。",
+        "city": "Invalid",
+        "ele": "pyro",
+        "weapon": "catalyst"
+    },
+    "zibai": {
+        "id": "zibai",
+        "name": "叶洛亚",
+        "prefix": "",
+        "star": 4,
+        "event_exclusive": false,
+        "intro": "执灯人调查分队「魇夜之莺」的成员，其人如手中提灯，既作指引，亦行关怀。",
+        "city": "Liyue",
+        "ele": "pyro",
+        "weapon": "catalyst"
+    },
+    "columbina_hyposelenia": {
+        "id": "columbina_hyposelenia",
+        "name": "兹白",
+        "prefix": "",
+        "star": 4,
+        "event_exclusive": false,
+        "intro": "璃月传说中的白马仙人，其名为兹白，是璃月仙话中最神秘的一位。",
+        "city": "Invalid",
+        "ele": "pyro",
+        "weapon": "catalyst"
+    },
+    "jahoda": {
+        "id": "jahoda",
+        "name": "哥伦比娅",
+        "prefix": "",
+        "star": 4,
+        "event_exclusive": false,
+        "intro": "挪德卡莱的月神「库塔尔」、前愚人众执行官第三席「少女」。但朋友们都这么称呼她——哥伦比娅·希珀塞莱尼娅。她更喜欢这个名字。",
+        "city": "Invalid",
+        "ele": "pyro",
+        "weapon": "catalyst"
+    },
+    "durin": {
+        "id": "durin",
+        "name": "雅珂达",
+        "prefix": "",
+        "star": 4,
+        "event_exclusive": false,
+        "intro": "无所不能（自称）的「秘闻馆」员工。",
+        "city": "Mondstadt",
+        "ele": "pyro",
+        "weapon": "catalyst"
     }
 }
