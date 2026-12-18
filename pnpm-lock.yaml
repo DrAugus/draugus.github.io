@@ -249,7 +249,7 @@ importers:
         version: 6.1.0
       element-plus:
         specifier: ^2.9.6
-        version: 2.14.9(vue@3.5.46)
+        version: 2.14.10(vue@3.5.46)
       markdown-it-mathjax3:
         specifier: ^5.0.0
         version: 5.2.0
@@ -2083,8 +2083,8 @@ packages:
   electron-to-chromium@1.5.496:
     resolution: {integrity: sha512-4sf4mO47X5zvV2sdcuxiI2JCk7isjijaim3YGhl3bleY+fOf7dvua8Ucg889v3htWk8bP3T2+eYVxx9bUGTvPQ==}
 
-  element-plus@2.14.9:
-    resolution: {integrity: sha512-ugBD9sxCQNLNhqzQLB2xdtkqGAE395pJ/p8ck8wzKS490lAf6OfANOuZN3+n97fFA7DfTgn/8W+p74e9IIMUYQ==}
+  element-plus@2.14.10:
+    resolution: {integrity: sha512-L1a9UR+xlIWt0jnybHZhRAwT3aH8CXl3bl4GjIB0N4UmjZ6oTiQg65XkdnH2TRNAbjShK+gyoQAVqW4/oRikHA==}
     peerDependencies:
       vue: ^3.3.7
 
@@ -3223,8 +3223,8 @@ packages:
       postcss:
         optional: true
 
-  vue-component-type-helpers@3.3.14:
-    resolution: {integrity: sha512-Pq3+OnbCiPCHk0R7KSZrx+j/XXaUn2kSQ1epxq60w8CPbByLjC1EJgV51n4WY851sTXUVzsNMuitywdkdVyKjA==}
+  vue-component-type-helpers@3.4.3:
+    resolution: {integrity: sha512-TBhm70HDTWAZTKZbVbpckGA1toMRHzKQVSpqMmHGzCwhpRDlU8CBNwOeVlzW/6kPeAockfru2c3juh3l/k8XMQ==}
 
   vue-demi@0.14.10:
     resolution: {integrity: sha512-nMZBOwuzabUO0nLgIcc6rycZEebF6eeUfaiQx9+WSk8e29IbLvPU9feI6tqW4kTo3hvoYAJkMh8n8D0fuISphg==}
@@ -5141,7 +5141,7 @@ snapshots:
 
   electron-to-chromium@1.5.496: {}
 
-  element-plus@2.14.9(vue@3.5.46):
+  element-plus@2.14.10(vue@3.5.46):
     dependencies:
       '@ctrl/tinycolor': 4.3.2
       '@element-plus/icons-vue': 2.3.2(vue@3.5.46)
@@ -5158,7 +5158,7 @@ snapshots:
       memoize-one: 6.0.0
       normalize-wheel-es: 1.2.0
       vue: 3.5.46
-      vue-component-type-helpers: 3.3.14
+      vue-component-type-helpers: 3.4.3
 
   emoji-regex-xs@1.0.0: {}
 
@@ -6420,7 +6420,7 @@ snapshots:
       - typescript
       - universal-cookie
 
-  vue-component-type-helpers@3.3.14: {}
+  vue-component-type-helpers@3.4.3: {}
 
   vue-demi@0.14.10(vue@3.5.46):
     dependencies:
